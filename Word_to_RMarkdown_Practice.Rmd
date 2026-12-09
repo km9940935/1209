@@ -79,7 +79,7 @@ summary_data <- long_data %>%
     .groups = "drop"
   )
 
-print(summary_data)
+#print(summary_data)
 
 # Plot gene expression
 ggplot(summary_data,
